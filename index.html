@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mangoes Around, Comes Around | Golden Mango Slices</title>
+    <meta
+      name="description"
+      content="Fresh mango slices paired with alamang, ginisang bagoong, and asin. Inspired by Filipino merienda and the joy of sharing. Discover Mangoes Around, Comes Around."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="announcement">
+      ROOTED IN FILIPINO WARMTH. GOLDEN IN EVERY SLICE.
+    </div>
+    <header>
+      <a href="#" class="logo" aria-label="Mangoes Around home">
+        <img src="assets/brand-mark.svg" alt="Mangoes Around, Comes Around mango emblem">
+      </a>
+      <nav>
+        <a href="#collection">The collection</a>
+        <a href="#story">Our story</a>
+        <a href="#contact">Contact to order</a>
+      </nav>
+      <button class="bag" onclick="toggleCart(true)">
+        Bag
+        <span class="bag-count">0</span>
+      </button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-top">
+          <span>A TASTE OF THE PHILIPPINES.</span>
+          <span>MANGGA. OUR GOLDEN INSPIRATION.</span>
+        </div>
+        <h1>
+          A taste of home.
+          <br>
+          <em>
+            A little gold.
+          </em>
+        </h1>
+        <div class="hero-copy">
+          <p>Inspired by the Philippines' beloved national fruit. Crisp mango slices with alamang, bagoong, or asin: a familiar merienda, beautifully served.</p>
+          <a class="primary" href="#collection">Discover the collection</a>
+        </div>
+        <img
+          class="hero-photo"
+          src="https://pampangasbest.store/cdn/shop/products/Sweet-Bagoong-240g-2.jpg?v=1632636213"
+          alt="Green mango slices paired with sweet bagoong on a wooden tray"
+          referrerpolicy="no-referrer"
+        >
+        <div class="stamp">
+          MANGOES
+          <span>around</span>
+          COMES AROUND
+        </div>
+        <div class="hero-bottom">
+          <span>MANGGA, WITH LOVE.</span>
+          <span>INSPIRED BY HOME.</span>
+          <span>MADE TO SHARE.</span>
+        </div>
+      </section>
+      <div class="ticker">
+        <span>Sarap in every slice</span>
+        <i>
+          ✳
+        </i>
+        <span>A little pasalubong</span>
+        <i>
+          ✳
+        </i>
+        <span>Golden moments, shared</span>
+        <i>
+          ✳
+        </i>
+      </div>
+      <section class="collection" id="collection">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">THE FILIPINO PAIRINGS</span>
+            <h2>How do you like your mangga?</h2>
+          </div>
+          <p>
+            Crisp, tart mango slices. Three beloved pairings.
+            <br>
+            Pick your favorite sawsawan.
+          </p>
+        </div>
+        <div class="products">
+          <article class="product">
+            <div class="product-image">
+              <img
+                src="https://i.pinimg.com/736x/47/25/03/472503729a5f463a205c098f8a0bd583.jpg"
+                alt="Green mango slice dipped in shrimp bagoong alamang"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="tag">
+                SALTY
+                &
+                SAVORY
+              </span>
+            </div>
+            <div class="product-info">
+              <h3>Mangga at Alamang</h3>
+              <button class="add" aria-label="Add Mangga at Alamang to bag" onclick="add(0)">+</button>
+            </div>
+            <p>Fresh green mango slices with shrimp paste</p>
+            <span class="price">₱280</span>
+          </article>
+          <article class="product">
+            <div class="product-image">
+              <img
+                src="https://pampangasbest.store/cdn/shop/products/Sweet-Bagoong-240g-2.jpg?v=1632636213"
+                alt="Green mango wedges served around a bowl of sweet cooked bagoong"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="tag">
+                RICH
+                &
+                UMAMI
+              </span>
+            </div>
+            <div class="product-info">
+              <h3>Mangga at Bagoong</h3>
+              <button class="add" aria-label="Add Mangga at Bagoong to bag" onclick="add(1)">+</button>
+            </div>
+            <p>Fresh green mango slices with ginisang bagoong</p>
+            <span class="price">₱310</span>
+          </article>
+          <article class="product">
+            <div class="product-image">
+              <img
+                src="https://tokyo-kitchen.icook.network/uploads/step/cover/1217289/large_cd1fa05d186c886b.jpg"
+                alt="Sliced green mango sprinkled with coarse salt"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <span class="tag">THE SIMPLE CLASSIC</span>
+            </div>
+            <div class="product-info">
+              <h3>Mangga at Asin</h3>
+              <button class="add" aria-label="Add Mangga at Asin to bag" onclick="add(2)">+</button>
+            </div>
+            <p>Fresh green mango slices with a pinch of salt</p>
+            <span class="price">₱810</span>
+          </article>
+        </div>
+        <div class="pairing-notes">
+          <p>
+            <strong>A note on the names:</strong>
+            Alamang is shrimp-based bagoong. Here, the bagoong pairing highlights the cooked, ginisang style. Alamang and bagoong pairings contain shrimp.
+          </p>
+          <details>
+            <summary>
+              Photo credits
+              &amp;
+              pairing references
+            </summary>
+            <p>
+              Serving inspiration from
+              <a
+                href="https://www.pinterest.com/pin/how-to-make-ginisang-bagoong--88031367706469516/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ginisang Bagoong on Pinterest
+              </a>
+              ,
+              <a href="https://pampangasbest.store/products/sweet-bagoong" target="_blank" rel="noopener noreferrer">Pampanga's Best</a>
+              , and
+              <a href="https://icook.tw/recipes/250090" target="_blank" rel="noopener noreferrer">iCook</a>
+              . The asin image illustrates mango salted during preparation. These are reference photos, not photographs of our products; no affiliation is implied.
+            </p>
+            <p>
+              Learn about
+              <a href="https://panlasangpinoy.com/what-is-bagoong-alamang/" target="_blank" rel="noopener noreferrer">alamang and ginisang bagoong</a>
+              and
+              <a
+                href="https://www.deklompsantander.com/journal/green-mangoes-in-the-philippines"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                green mango with salt
+              </a>
+              .
+            </p>
+          </details>
+        </div>
+        <p class="notice" style="margin-top:28px">A concept collection. Products and prices are illustrative; ordering is not yet available.</p>
+      </section>
+      <section class="story" id="story">
+        <img
+          src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=1000&q=85"
+          alt="A close look at golden tropical mangoes"
+        >
+        <div class="story-copy">
+          <span class="eyebrow">OUR FILIPINO INSPIRATION</span>
+          <h2>
+            Our national fruit.
+            <br>
+            A familiar kind of joy.
+          </h2>
+          <p>In the Philippines, the mango is our national fruit, and a familiar pleasure at the table. Its golden sweetness inspires a collection that celebrates Filipino warmth, generosity, and the simple joy of offering someone a little more.</p>
+          <p>From an afternoon merienda to a pasalubong brought home for loved ones, food can say what words sometimes cannot: I thought of you. Mangoes Around, Comes Around carries that spirit into every golden moment.</p>
+          <a class="text-link" href="#collection">Find something to share</a>
+        </div>
+      </section>
+      <section class="culture" aria-labelledby="culture-title">
+        <div class="culture-intro">
+          <span class="eyebrow">THE BEAUTY OF EVERYDAY TRADITIONS</span>
+          <h2 id="culture-title">
+            Golden fruit.
+            <br>
+            Filipino soul.
+          </h2>
+          <p>A collection inspired by the ways we gather, give, and make each other feel at home.</p>
+        </div>
+        <div class="rituals">
+          <article>
+            <span class="ritual-word" lang="fil">Merienda</span>
+            <h3>A pause, made sweeter.</h3>
+            <p>An afternoon snack becomes a reason to slow down. Pair your mango slices with tea or coffee, and stay a little longer.</p>
+          </article>
+          <article>
+            <span class="ritual-word" lang="fil">Pasalubong</span>
+            <h3>A little something from the heart.</h3>
+            <p>
+              A gift brought home after a journey. Share a golden treat that says,
+              &ldquo;
+              You were on my mind.
+              &rdquo;
+            </p>
+          </article>
+          <article>
+            <span class="ritual-word" lang="fil">Salu-salo</span>
+            <h3>Always room for one more.</h3>
+            <p>A gathering around food and good company. Set out a plate, pass it around, and enjoy the sweetness together.</p>
+          </article>
+        </div>
+        <p class="weave-note">Our woven accents take inspiration from banig, traditional Philippine woven mats.</p>
+      </section>
+      <section class="newsletter" id="contact" aria-labelledby="contact-title">
+        <span class="eyebrow">TULOY PO KAYO &middot; YOU ARE WELCOME HERE</span>
+        <h2 id="contact-title">Contact us to buy mangoes.</h2>
+        <p>Get in touch to ask about availability and place your order.</p>
+        <address class="purchase-contacts">
+          <div class="purchase-contact">
+            <span class="eyebrow">EMAIL</span>
+            <a href="mailto:patjacinto2201@gmail.com">patjacinto2201@gmail.com</a>
+          </div>
+          <div class="purchase-contact">
+            <span class="eyebrow">FACEBOOK</span>
+            <a href="https://www.facebook.com/patricia.jacinto.3154" target="_blank" rel="noopener noreferrer">pat jacinto</a>
+          </div>
+        </address>
+      </section>
+    </main>
+    <footer>
+      <a href="#" class="logo">
+        <img src="assets/brand-mark.svg" alt="Mangoes Around, Comes Around">
+      </a>
+      <p>A little Filipino warmth. A golden everyday.</p>
+      <p>
+        ©
+        <span id="year">
+        </span>
+        Mangoes Around. Concept storefront.
+      </p>
+    </footer>
+    <aside class="drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-top">
+        <h2 style="font-size:35px">Your golden bag</h2>
+        <button class="close" onclick="toggleCart(false)" aria-label="Close shopping bag">×</button>
+      </div>
+      <div id="cart-items">
+      </div>
+      <div class="total">
+        <p>Subtotal</p>
+        <p id="subtotal">₱0</p>
+      </div>
+      <p class="notice">This is a concept store. Checkout and payment are not connected.</p>
+      <button class="primary" onclick="toggleCart(false)">Continue exploring</button>
+    </aside>
+    <div class="toast" role="status">
+    </div>
+    <script src="script.js" defer>
+    </script>
+  </body>
+</html>
