@@ -1,12 +1,13 @@
 // Product order matches the three collection cards in index.html.
-const products = [
-  { name: 'Mangga at Alamang', price: 280 },
-  { name: 'Mangga at Bagoong', price: 310 },
-  { name: 'Mangga at Asin', price: 810 },
-];
+const productNames = ['Mangga at Alamang', 'Mangga at Bagoong', 'Mangga at Asin'];
+const sizes = [{ name: 'M', price: 50 }, { name: 'L', price: 100 }];
+const products = productNames.flatMap(name => sizes.map(size => ({
+  name: `${name} (${size.name})`,
+  price: size.price,
+})));
 
-const CART_STORAGE_KEY = 'mangoes-around-cart';
-const EMPTY_CART = [0, 0, 0];
+const CART_STORAGE_KEY = 'mangoes-around-cart-v2';
+const EMPTY_CART = products.map(() => 0);
 let toastTimer;
 let cart = loadCart();
 
@@ -14,7 +15,8 @@ function loadCart() {
   try {
     const savedCart = JSON.parse(localStorage.getItem(CART_STORAGE_KEY));
 
-    if (Array.isArray(savedCart) && savedCart.length === products.length) {
+    if (Array.isArray(savedCart) && savedCart.length === products.length
+      && savedCart.every(quantity => Number.isSafeInteger(quantity) && quantity >= 0)) {
       return savedCart;
     }
   } catch {
@@ -80,7 +82,9 @@ function change(index, adjustment) {
   renderCart();
 }
 
-function add(index) {
+function add(productIndex) {
+  const sizeIndex = Number(document.getElementById(`size-${productIndex}`).value);
+  const index = productIndex * sizes.length + sizeIndex;
   change(index, 1);
 
   const toast = document.querySelector('.toast');

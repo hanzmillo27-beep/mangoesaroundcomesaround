@@ -929,3 +929,21 @@ a:focus-visible,button:focus-visible,input:focus-visible {
   text-decoration: underline;
   text-underline-offset: 5px;
 }
+
+
+.size-picker {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:16px 0 10px;
+  font-size:14px;
+}
+
+.size-picker select {
+  padding:10px 14px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:#fffbed;
+  color:var(--wine);
+  font:inherit;
+}
